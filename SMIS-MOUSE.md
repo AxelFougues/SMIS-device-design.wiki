@@ -1,0 +1,1 @@
+This is just a mouse with a SMIS CUBE equivalent inside and the inductors placed under the keys. It can give real time feedback while using a pc. I made one... soo much fun! Not much more to say about it other than it's much more easy to make, doesn't need a battery and the audio can be either Bluetooth or through the usb cable.
