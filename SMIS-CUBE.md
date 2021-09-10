@@ -17,3 +17,4 @@ Their resistance was matched to the amplifier's power so that they don't overhea
 * Inductors: 1mH 12.4Ohm 3*8mm axial inductors
 * Battery: MakerHawk 3.7V 1000mAh
 * Amplifier: [PAM8406 Bluetooth 5.0 Amplifier Board DC 3.7-5V Stereo Audio AMP 5W+5W 2.0 Channel with 3.5mm AUX](https://www.aliexpress.com/item/1005001764398401.html?spm=a2g0s.9042311.0.0.41826c37aRZcOw)
+*A reed switch is used in the front of the cube to trigger the on-off jumper of the amp.
