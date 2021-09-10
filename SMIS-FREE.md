@@ -1,0 +1,4 @@
+The SMIS FREE is designed to be hands free. The body is strapped to the wrist and rings are used to fit the inductors close to the implants. This model is essential to everyday convenient usage and Augmented Reality applications. Other than the difference in format the specs and components are identical to the cube.
+Ideally the FREE would have an additional wired audio input for usages where the Bluetooth latency is too high and additional compatibility with any device.
+
+There is no functional prototype to this day but the inductor on a ring setup has been tested in other configurations and works very well.
